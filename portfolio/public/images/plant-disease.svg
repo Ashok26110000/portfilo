@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F1626"/>
+      <stop offset="100%" stop-color="#151E33"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#4F7CFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g opacity="0.15">
+    <circle cx="700" cy="80" r="140" fill="#4F7CFF"/>
+    <circle cx="60" cy="450" r="160" fill="#22D3EE"/>
+  </g>
+  <g transform="translate(400,250)">
+    <path d="M0,-120 C70,-110 110,-50 100,10 C90,80 30,120 0,120 C-30,120 -90,80 -100,10 C-110,-50 -70,-110 0,-120 Z"
+          fill="none" stroke="url(#leaf)" stroke-width="3"/>
+    <path d="M0,-110 L0,110" stroke="url(#leaf)" stroke-width="2" opacity="0.6"/>
+    <path d="M0,-60 L45,-30 M0,-10 L55,20 M0,40 L45,70" stroke="url(#leaf)" stroke-width="2" opacity="0.5"/>
+    <path d="M0,-60 L-45,-30 M0,-10 L-55,20 M0,40 L-45,70" stroke="url(#leaf)" stroke-width="2" opacity="0.5"/>
+    <circle cx="35" cy="-20" r="6" fill="#EF4444" opacity="0.75"/>
+    <circle cx="-25" cy="35" r="9" fill="#EF4444" opacity="0.6"/>
+    <circle cx="10" cy="70" r="5" fill="#EF4444" opacity="0.7"/>
+  </g>
+  <g transform="translate(400,250)" font-family="monospace" font-size="14" fill="#7C87A3">
+    <text x="-95" y="160" opacity="0.8">CNN Confidence: 96.4%</text>
+  </g>
+  <text x="400" y="450" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="600" fill="#EAEDF6">
+    Plant Disease Detection
+  </text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F1626"/>
+      <stop offset="100%" stop-color="#151E33"/>
+    </linearGradient>
+    <linearGradient id="gem" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7DA0FF"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <g opacity="0.15">
+    <circle cx="80" cy="90" r="130" fill="#22D3EE"/>
+    <circle cx="720" cy="420" r="150" fill="#4F7CFF"/>
+  </g>
+  <g transform="translate(400,235)">
+    <polygon points="0,-90 55,-35 35,70 -35,70 -55,-35" fill="none" stroke="url(#gem)" stroke-width="3"/>
+    <polygon points="0,-90 55,-35 0,-10 -55,-35" fill="url(#gem)" opacity="0.25"/>
+    <line x1="0" y1="-90" x2="0" y2="-10" stroke="url(#gem)" stroke-width="1.5" opacity="0.7"/>
+    <line x1="-55" y1="-35" x2="55" y2="-35" stroke="url(#gem)" stroke-width="1.5" opacity="0.7"/>
+    <line x1="0" y1="-10" x2="-35" y2="70" stroke="url(#gem)" stroke-width="1.5" opacity="0.7"/>
+    <line x1="0" y1="-10" x2="35" y2="70" stroke="url(#gem)" stroke-width="1.5" opacity="0.7"/>
+  </g>
+  <g transform="translate(400,235)" font-family="monospace" font-size="13" fill="#7C87A3">
+    <text x="-150" y="140" opacity="0.85">₹ Cart · Wishlist · Checkout · Orders</text>
+  </g>
+  <text x="400" y="440" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="600" fill="#EAEDF6">
+    JewelKart — Jewellery E-Commerce
+  </text>
+</svg>
